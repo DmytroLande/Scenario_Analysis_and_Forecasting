@@ -1,8 +1,8 @@
-# RAG-SAF
+# Scenario_Analysis_and_Forecasting
 
 ## Evidence-Based Scenario Analysis and Forecasting Framework
 
-Version 1.1 вЂ” AgentFlow-based multi-agent realization
+Version 1.1 AgentFlow-based multi-agent realization
 
 ## 1. Concept and purpose
 
