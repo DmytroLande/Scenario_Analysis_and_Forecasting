@@ -3,6 +3,7 @@
 ## Evidence-Based Scenario Analysis and Forecasting Framework
 
 Version 1.1 AgentFlow-based multi-agent realization
+![RAG-SAF Framework](PIC/RAG.png)
 
 ## 1. Concept and purpose
 
@@ -173,3 +174,5 @@ The potential contribution of RAG-SAF lies in the integration of documentary evi
 The use of an LLM as a semantic interpreter of a no-code program is a design approach, not a guarantee of deterministic program execution. Strict control-flow compliance, context retention, complete corpus processing, correct calculations, and reproducibility depend on the selected LLM and its available tools. External orchestration may be required when formal state persistence, strict execution guarantees, or auditability are essential.
 
 RAG-SAF is thus a methodological framework for the transformation of document collections into evidence-based scenario conclusions that support decisions. AF-RAG-SAF is its proposed executable multi-agent realization. The framework and program require independent experimental validation before their effectiveness can be asserted in specific application domains.
+
+© [Dmytro Lande](https://github.com/DmytroLande), 2026.
